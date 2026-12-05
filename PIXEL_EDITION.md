@@ -1,0 +1,2 @@
+# Pixel Edition
+Original procedural pixel art is bundled in client/public/pixel. No external image downloads are required. The optional Python/Pillow generator in scripts is only for regenerating artwork, not running the app. Pixelify Sans is loaded through Google Fonts with a fallback. Weather scene selects the landscape; quests and places have fixed themed landscapes. Sunset art is used for Places, not a timed sunset detector. Existing Three.js world and backend are retained. Browser/build testing is still required.
